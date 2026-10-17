@@ -1,0 +1,22 @@
+[project]
+name = "domain-filter"
+version = "0.1.0"
+description = "Send background browser traffic (Brave services, ads, telemetry) over your own connection instead of a metered proxy."
+readme = "README.md"
+authors = [{ name = "4EYES44", email = "erererer1967@gmail.com" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+domain-filter = "domain_filter.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"
