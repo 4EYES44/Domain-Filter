@@ -6,6 +6,9 @@ dist/
 wheels/
 *.egg-info
 .python-version
+AGENTS.md
+GLOSSARY.md
+docs/
 
 # Virtual environments
 .venv

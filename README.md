@@ -1,4 +1,6 @@
-# domain-filter
+# Domain-Filter
+
+Many proxy providers don't offer domain filtering in their plans, or don't do it well. `domain-filter` gives you that on your side, in a simple way, with no provider support needed.
 
 Save GBs on a metered proxy. Chromium-based browsers (Brave especially) make a lot of background requests — updates, telemetry, ads, analytics — and every byte goes through your paid proxy. `domain-filter` builds the Chromium flag that sends those hosts over **your own connection** instead, while the site you are scraping still uses the proxy.
 
@@ -60,5 +62,3 @@ domain-filter
 ```bash
 uv run pytest
 ```
-
-See `GLOSSARY.md` for the vocabulary (Proxy, Direct, Bypass, Block, Domain entry, …).
