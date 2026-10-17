@@ -10,7 +10,7 @@ Made for [Botasaurus](https://github.com/omkarcloud/botasaurus). Plain Selenium 
 pip install git+https://github.com/4EYES44/Domain-Filter
 ```
 
-Python 3.10+, no dependencies.
+Python 3.12+, no dependencies.
 
 ## Use
 
